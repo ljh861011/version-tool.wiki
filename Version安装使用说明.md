@@ -6,39 +6,30 @@
 
 ```
 spring:
+  **#数据源配置**
   datasource:
     driver-class-name: com.ibm.db2.jcc.DB2Driver
     url: jdbc:db2://localhost:50000/test
     username: db2inst1
     password: Hello123#
+  **#文件大小配置**
   servlet:
     multipart:
       #单个文件大小
       max-file-size: 100MB
       #总上传的数据大小
       max-request-size: 100MB
-mybatis-plus:
-  mapper-locations: classpath*:/mapper/**/*.xml
-  configuration:
-    cache-enabled: false
+ **#登录用户配置**
 version:
   system:
     user: admin
     password: admin
+ **#服务端口配置**
 server:
   port: 9568
+**#FTP参数配置**
 ftp:
   #Passive或Active
   mode: Passive
   charset: UTF-8
-pagehelper:
-  row-bounds-with-count: true
-management:
-  endpoints:
-    web:
-      exposure:
-        include: "*"
-  endpoint:
-    health:
-      show-details: always
 ```
