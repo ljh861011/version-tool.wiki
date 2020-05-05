@@ -38,6 +38,6 @@ ftp:
 ## 3. 启动
 进入到解压目录，执行命令
 java -jar version-tool-1.0-SNAPSHOT.jar
-
+访问地址：http://localhost:9567
 # 功能说明
 1、
