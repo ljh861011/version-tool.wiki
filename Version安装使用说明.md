@@ -2,8 +2,9 @@
 ## 1. 创建相关表
 * 创建数据表tbl_transMonitor、tbl_laneVerCtrl、tbl_laneUpgVerMsg，表结构详见温总的"设计文档"
 * 创建DTP任务表，表名固定为：DTP_TASK_VERSION
-## 2. 配置config/application.yml
-  服务端口默认配置为9567
+## 2. 解压version-tool.zip压缩包
+## 3. 配置config/application.yml
+  服务端口默认配置为9567，默认配置如下，可根据实际需求修改
 ```
 spring:
 #服务端口配置
@@ -34,3 +35,9 @@ ftp:
   mode: Passive
   charset: UTF-8
 ```
+## 3. 启动
+进入到解压目录，执行命令
+java -jar version-tool-1.0-SNAPSHOT.jar
+
+# 功能说明
+1、
