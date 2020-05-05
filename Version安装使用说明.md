@@ -6,6 +6,9 @@
 
 ```
 spring:
+#服务端口配置
+server:
+  port: 9567
   #数据源配置
   datasource:
     driver-class-name: com.ibm.db2.jcc.DB2Driver
@@ -24,9 +27,7 @@ version:
   system:
     user: admin
     password: admin
- #服务端口配置
-server:
-  port: 9568
+
 #FTP参数配置
 ftp:
   #Passive或Active
